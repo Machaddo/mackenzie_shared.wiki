@@ -1,6 +1,6 @@
-# Nome: Rodrigo Mello de Campos Silva | RA: 10409316 
+### Nome: Rodrigo Mello de Campos Silva | RA: 10409316 
 
-## Nome: Gabriel Forster Souza | RA: 10409702
+### Nome: Gabriel Forster Souza | RA: 10409702
 
 ### Nome Vitor Leandro Machado | RA: 10409358
 
