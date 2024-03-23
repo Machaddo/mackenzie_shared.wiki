@@ -10,4 +10,4 @@
 
 Version 2.0
 
-# ![ecommercev2](https://github.com/Machaddo/mackenzie_shared/assets/129999046/46ac7b89-5a99-447c-94d0-b2f60288f94c) 
+# ![ecommercev2](https://github.com/Machaddo/mackenzie_shared/assets/129999046/e61f1e54-0388-404c-86cf-1f562b8ee56e)
