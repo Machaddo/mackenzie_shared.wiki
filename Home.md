@@ -1,13 +1,18 @@
-<h1>
-  Olá!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-</h1>
+### 👋 Ei, seja bem-vindo!
 
-Este wiki foi criado com uso exclusivo para os projetos desenvolvidos, em conjunto, na Universidade Mackenzie. :mortar_board:
+### :mortar_board: Integrantes:
 
-<div align="center">
-  <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"/>
-</div>
- 
+Nome: Rodrigo Mello de Campos Silva |
+RA:10409316
 
-Sinta-se a vontade para acompanhar nossa jornada!
+Nome: Vitor Leandro Machado |
+RA: 10409358
+
+Nome: Gabriel Forster Silva |
+RA: 36228000-9
+
+---
+
+### Breve descrição:
+
+O projeto proposto visa criar uma plataforma de e-commerce especializada na venda de roupas, calçados e acessórios. Com o crescimento do comércio eletrônico e a mudança de hábitos de consumo, a demanda por uma experiência de compra online na indústria da moda tem aumentado. A plataforma oferecerá uma ampla variedade de marcas, estilos e tamanhos para atender às preferências de um público diversificado. Além disso, recursos como provadores virtuais, recomendações personalizadas e opções de pagamento seguras serão implementados para melhorar a experiência do usuário.
