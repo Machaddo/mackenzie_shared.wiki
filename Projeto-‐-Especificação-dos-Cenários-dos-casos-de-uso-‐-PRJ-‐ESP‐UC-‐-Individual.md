@@ -1,0 +1,1 @@
+[caso_de_uso_projeto.pdf](https://github.com/Machaddo/mackenzie_shared/files/14939208/caso_de_uso_projeto.pdf)
