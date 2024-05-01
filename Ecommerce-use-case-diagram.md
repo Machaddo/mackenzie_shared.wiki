@@ -14,4 +14,6 @@
 
 **Versão 2.0** - Modelo de casos de uso
 
-# ![UseCaseDiagram1](https://github.com/Machaddo/mackenzie_shared/assets/129999046/ede676ae-5ae3-4285-ab0b-2426201d2f22) 
+![diagrama_casos_de_uso_2](https://github.com/Machaddo/mackenzie_shared/assets/128878637/24ab2a92-fa25-483a-84da-5d766c478f69)
+
+
