@@ -7,7 +7,7 @@
 ---
 
 **Version 1.0** - Modelo de processo de negócio
-# ![UseCaseDiagram1] (https://github.com/Machaddo/mackenzie_shared/assets/128878637/5d52dca8-d34e-4ccd-82d2-4b5bbe76e271)
+![diagrama_casos_de_uso](https://github.com/Machaddo/mackenzie_shared/assets/128878637/8b073a57-0a4f-4589-b0c3-778d03ad8f97)
 
 
 **Version 2.0** - Casos de uso
