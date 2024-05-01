@@ -10,6 +10,7 @@
 
 ![diagrama_casos_de_uso](https://github.com/Machaddo/mackenzie_shared/assets/128878637/8b073a57-0a4f-4589-b0c3-778d03ad8f97)
 
+---
 
 **Version 2.0** - Casos de uso
 
