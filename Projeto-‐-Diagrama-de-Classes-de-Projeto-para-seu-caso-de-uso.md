@@ -7,4 +7,5 @@ Nome: Gabriel Forster Souza | RA: 10409702
 ***
 Diagrama:
 
-![diagrama_de_classes_de_projeto](https://github.com/Machaddo/mackenzie_shared/assets/128878637/a991b6fd-31e5-45b9-b94b-8115d1b2959d)
+![diagrama_3_3 drawio](https://github.com/Machaddo/mackenzie_shared/assets/128878637/4e031509-2932-4ee2-af72-2542a7a67f86)
+
