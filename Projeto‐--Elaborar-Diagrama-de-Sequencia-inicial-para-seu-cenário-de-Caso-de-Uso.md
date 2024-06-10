@@ -11,6 +11,5 @@ RA: 10409702
 Caso de uso: Compra de produto
 
 Diagrama:
-
-![diagrama_sequencia_inicial](https://github.com/Machaddo/mackenzie_shared/assets/128878637/8a2b2a19-cab1-436a-a642-6a0cebbf9c98)
+![Apresentação1](https://github.com/Machaddo/mackenzie_shared/assets/128878637/4ab40858-6d06-4ad8-92fc-c758a012766b)
 
